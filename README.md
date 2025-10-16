@@ -49,9 +49,9 @@ Transition Table:
 Simulation:
 
 ```
-Input String:  a b a b
-State:         q0 q2 q1 q2 q1
-Output:        0  1  1  1  1
+Input String:  a  b  a  b
+State:      q0 q2 q1 q2 q1
+Output:        0  1  1  1  
 ```
 
 ## License
